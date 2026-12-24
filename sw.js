@@ -1,4 +1,4 @@
-const CACHE = "satishjhanwer-v1798125991833";
+const CACHE = "satishjhanwer-v1798129823637";
 const OFFLINE_URL = "/offline.html";
 const MATCH = { ignoreVary: true };
 const RETRY_DELAY_MS = 300;
