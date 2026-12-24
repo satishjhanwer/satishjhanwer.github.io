@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{m as t,t as n}from"./motion-5RfE8X2M.js";var r=e(t(),1);function i(e=`-100px`,t=!0){let i=r.useRef(null);return{ref:i,inView:n(i,{once:t,margin:e})}}export{i as t};

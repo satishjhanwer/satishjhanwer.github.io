@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{m as t}from"./motion-5RfE8X2M.js";var n=e(t(),1),r=typeof matchMedia==`function`&&matchMedia(`(min-width: 901px)`).matches?`gitlog`:`timeline`,i=new Set;function a(e){e!==r&&(r=e,i.forEach(e=>e()))}function o(e){return i.add(e),()=>{i.delete(e)}}function s(){return n.useSyncExternalStore(o,()=>r)}export{s as n,a as t};

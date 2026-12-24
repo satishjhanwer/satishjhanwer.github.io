@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dl_DZoUm.js";import{m as t}from"./motion-5RfE8X2M.js";var n=e(t(),1);function r(e,t){n.useEffect(()=>{if(t)return document.body.classList.add(e),()=>document.body.classList.remove(e)},[e,t])}export{r as t};
