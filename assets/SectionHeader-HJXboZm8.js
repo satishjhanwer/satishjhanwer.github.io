@@ -1,0 +1,1 @@
+import{dt as e}from"./content-CyvC90Ql.js";import{p as t}from"./motion-5RfE8X2M.js";var n=t();function r({id:t,visuallyHidden:r}){return n.jsxs(`div`,{className:r?`sec-hdr sr-only`:`sec-hdr`,children:[n.jsx(`h2`,{className:`sec-title`,children:e(t).title}),n.jsx(`div`,{className:`sec-line`})]})}export{r as t};
